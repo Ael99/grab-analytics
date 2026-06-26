@@ -1,0 +1,10 @@
+confluent-kafka==2.14.2
+psycopg2-binary==2.9.12
+python-dotenv==1.0.1
+pandas==2.2.2
+pyarrow==19.0.1
+crewai==1.14.7
+crewai-tools==0.47.1
+litellm==1.63.0
+python-pptx==1.0.2
+openai==1.82.1
